@@ -23,7 +23,7 @@ Has two buttons:
 - "Aerial image folder" browse button -> Opens file picker where the user can select the folder for the aerial images.
 - "Coverage SOSI" browse button -> Opens file picker where the user can select the SOSI coverage file.
 - "Water polygon SOSI" browse button -> Opens file picker where the user can select the SOSI water polygon file. (Optional)
-- "Create new project" button -> Opens file picker , creates a new project based on the set location, and navigates to Project Overview. 
+- "Create new project" button -> Opens file picker, creates a new project based on the set location, and navigates to Project Overview. 
 
 ### Project overview
 
@@ -57,6 +57,27 @@ Has two buttons:
   - "Stop Analysis" button -> Stops the analysis and navigates back to the overview page.
 
 - "Classify images" button -> Navigates to the Analysis View page (Disabled if no analysis has run)
+
+### Analysis View page
+
+- Side bar:
+  - Horizontal view button -> Sets the view mode to horizontal
+  - Vertical view button -> Sets the view mode to vertical
+  - Grid 2x2 view button -> Sets the view mode to a grid with 2x2 images
+  - Grid 3x3 view button -> Sets the view mode to a grid with 3x3 images
+  - Free view button -> Sets the view mode to free mode
+
+### Settings page
+- "Language" Dropdown -> Dropdown for setting the language
+  - System locale -> Sets the language to the user's system settings (Default)
+  - English -> Sets the language to English
+  - Norwegian -> Sets the language to Norwegian
+
+- "Colour theme" Dropdown -> Dropdown for setting the colour theme
+  - System mode -> Sets the colour theme to the user's system settings (Default)
+  - Light mode -> Sets the colour theme to light mode
+  - Dark mode-> Sets the colour theme to dark mode
+
 
 
 ## Navigate SKAVL Topbar
