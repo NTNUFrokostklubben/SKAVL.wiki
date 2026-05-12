@@ -86,26 +86,22 @@ Navigate to the extracted folder and run ```skavl.exe``` and select ```Allow``` 
   - "Cancel" button -> Cancel classifying anomaly and navigates back to Anomaly View page
   - "Confirm" button -> Confirms classifying anomaly (if it has anomaly type), saves the classification and navigates back to Anomaly View page
 
-- "Remaining unclassified images: X" label -> Displays the current amount of images with a confidence level over the current threshold that remain unclassified
+- "Remaining unclassified images: X" label -> Displays the current number of images with a confidence level over the current threshold that remain unclassified
 
 #### View modes
 - Current image is highlighted in red
 - Can zoom in on each image
-
-- Horizontal view button:
+- **Horizontal view**:
   - Displays 5 images horizontally 
-
-- Vertical view button:
+- **Vertical view**:
   - Displays 5 images vertically 
-
-- Grid 2x2 view button:
+- **Grid 2x2 view**:
   - Displays 4 images:
     - Image 1 -> Top left
     - Image 2 -> Top right
     - Image 3 -> Bottom left (current and highlighted image)
     - Image 4 -> Bottom right
-
-- Grid 3x3 view button:
+- **Grid 3x3 view**:
   - Displays 9 images:
     - Image 1 -> Top left
     - Image 1 -> Top middle
@@ -116,8 +112,7 @@ Navigate to the extracted folder and run ```skavl.exe``` and select ```Allow``` 
     - Image 7 -> Bottom left 
     - Image 8 -> Bottom middle 
     - Image 9 -> Bottom right
-
-- Free view
+- **Free view**
   - Displays 5 images (Current image + the 2 images before and after the current image)
   - Can select an image by ... and drag it around
   - TODO Matthew: Include latest changes
