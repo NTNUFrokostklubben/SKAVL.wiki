@@ -130,8 +130,9 @@ Navigate to the extracted folder and run ```skavl.exe``` and select ```Allow``` 
 
 
 
-## Navigate SKAVL Topbar
+## Navigate SKAVL
 
+### Topbar
 * Home -> Navigates to the home page if no project is open, to the project page if it is.
 * File
     - Save -> Saves the opened project in the same location.
@@ -144,3 +145,7 @@ Navigate to the extracted folder and run ```skavl.exe``` and select ```Allow``` 
     - Settings -> Navigates to the settings page.
 * Help 
     - About -> Opens a pop-up for information about the application and licenses.
+
+### Bottom bar
+- Label for displaying the current project opened (if there is one)
+- Navigates to the home/project overview page when pressed
