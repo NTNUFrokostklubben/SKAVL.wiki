@@ -14,7 +14,6 @@ Navigate to the extracted folder and run ```skavl.exe``` and select ```Allow``` 
 - Settings page
 
 ### Home page
-Has two buttons:
 - "Open former anomaly analysis" -> Opens file picker where the user can select the project to open.
 - "Create new anomaly analysis" -> Navigates to the "New Project" page.
 
@@ -66,6 +65,62 @@ Has two buttons:
   - Grid 2x2 view button -> Sets the view mode to a grid with 2x2 images
   - Grid 3x3 view button -> Sets the view mode to a grid with 3x3 images
   - Free view button -> Sets the view mode to free mode
+
+- "Anomaly Classification" bar (bottom bar):
+  - Slider for confidence threshold -> Sets the confidence level threshold for the images displayed in the view mode
+  - Input field for confidence threshold -> Sets the confidence level threshold for the images displayed in the view mode
+  - "Confirm Anomaly" button -> Opens dialog for confirming anomaly
+  - Label for if the image is:
+    - Unclassified
+    - Confirmed: Anomaly
+    - Confirmed: No Anomaly  
+  - "Arrow back" button -> Sets the current image in view mode to the previous image 
+  - Input field for current image -> Input field for current image, user can change the current image
+  - Label for total images
+  - "Arrow forward" button -> Sets the current image in view mode to the next image 
+
+- Confirm Anomaly dialog:
+  - Label for image name
+  - Segmented button for "Anomaly" and "No Anomaly" (default) -> user selects if the current image is an anomaly or not
+  - "Anomaly type" input field -> If the image has an anomaly, the user can select the anomaly type of the image or write their own (is saved)
+  - "Cancel" button -> Cancel classifying anomaly and navigates back to Anomaly View page
+  - "Confirm" button -> Confirms classifying anomaly (if it has anomaly type), saves the classification and navigates back to Anomaly View page
+
+- "Remaining unclassified images: X" label -> Displays the current amount of images with a confidence level over the current threshold that remain unclassified
+
+#### View modes
+- Current image is highlighted in red
+- Can zoom in on each image
+
+- Horizontal view button:
+  - Displays 5 images horizontally 
+
+- Vertical view button:
+  - Displays 5 images vertically 
+
+- Grid 2x2 view button:
+  - Displays 4 images:
+    - Image 1 -> Top left
+    - Image 2 -> Top right
+    - Image 3 -> Bottom left (current and highlighted image)
+    - Image 4 -> Bottom right
+
+- Grid 3x3 view button:
+  - Displays 9 images:
+    - Image 1 -> Top left
+    - Image 1 -> Top middle
+    - Image 2 -> Top right
+    - Image 4 -> Middle left
+    - Image 5 -> Middle middle (current and highlighted image)
+    - Image 6 -> Middle right
+    - Image 7 -> Bottom left 
+    - Image 8 -> Bottom middle 
+    - Image 9 -> Bottom right
+
+- Free view
+  - Displays 5 images (Current image + the 2 images before and after the current image)
+  - Can select an image by ... and drag it around
+  - TODO Matthew: Include latest changes
 
 ### Settings page
 - "Language" Dropdown -> Dropdown for setting the language
