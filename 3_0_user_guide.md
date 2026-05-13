@@ -6,3 +6,4 @@ Go to [releases](https://github.com/NTNUFrokostklubben/SKAVL/releases), select a
 ## Running
 Navigate to the extracted folder and run ```skavl.exe``` and select ```Allow``` when asked for network permissions.  
 
+## [Technical Description](https://github.com/NTNUFrokostklubben/SKAVL/wiki/3_1_technical_description)
