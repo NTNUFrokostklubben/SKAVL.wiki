@@ -1,5 +1,8 @@
 # Technical Description
 
+## Use case for SKAVL
+<img width="300" height="300" alt="usecase_bachelor drawio" src="https://github.com/user-attachments/assets/cf072d48-711f-4925-ac1d-5431cfb3dfa2" />
+
 ## Pages
 - Home page
 - New Project page
