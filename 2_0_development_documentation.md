@@ -1,10 +1,9 @@
 # Development documentation
 
-#### Development documentation for environment, running, and building:
+## [Environment](https://github.com/NTNUFrokostklubben/SKAVL/wiki/2_1_environment)
 
-1. [Environment](https://github.com/NTNUFrokostklubben/SKAVL/wiki/2_1_environment)
-2. [Running](https://github.com/NTNUFrokostklubben/SKAVL/wiki/2_2_running)
-3. [Building](https://github.com/NTNUFrokostklubben/SKAVL/wiki/2_3_building)
+## [Running](https://github.com/NTNUFrokostklubben/SKAVL/wiki/2_2_running)
+## [Building](https://github.com/NTNUFrokostklubben/SKAVL/wiki/2_3_building)
 
 
 Documentation for the latest main branch release will be available on the gh-pages. To generate local docs, use the pdoc package with the command.
