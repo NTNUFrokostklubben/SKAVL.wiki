@@ -6,10 +6,6 @@ SKAVL is the module responsible for the application's frontend and serves as the
 
 ## [User guide](https://github.com/NTNUFrokostklubben/SKAVL/wiki/3_0_user_guide)
 
-## Usecase for SKAVL
-<img width="300" height="300" alt="usecase_bachelor drawio" src="https://github.com/user-attachments/assets/cf072d48-711f-4925-ac1d-5431cfb3dfa2" />
-
-
 ## License
 Open-source: AGPL-3.0 (see LICENSE)
 
