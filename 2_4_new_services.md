@@ -19,3 +19,5 @@ if(NOT EXISTS "${TILER_DEST}")
 endif()
 ```
 
+If linux support is to be implemented, this implementation will be needed for both the Report generation module as well as the Anomaly Detection Module as currently they are only supported on windows.
+
